@@ -62,7 +62,8 @@ The aim is to design and simulate a 2:1 multiplexer (MUX) using Synopsys EDA too
 
 ### 1. Transient Analysis Output
 
-<img width="1920" height="1080" alt="Screenshot 2026-11-30 105725" src="https://github.com/user-attachments/assets/9394ed9e-ecdf-4a44-9d1a-288c5b71b66c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a60a8a71-c84e-4817-8d8b-7bcc473c51d1" />
+
 
 
 ## Results
